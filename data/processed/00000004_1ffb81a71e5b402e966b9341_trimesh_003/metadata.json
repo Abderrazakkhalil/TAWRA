@@ -1,0 +1,25 @@
+{
+  "asset_id": "00000004_1ffb81a71e5b402e966b9341_trimesh_003",
+  "source_mesh": "D:\\telechargement\\retrieve_extracted\\00000004\\00000004_1ffb81a71e5b402e966b9341_trimesh_003.obj",
+  "generation_date": "2026-01-07T22:46:38.172694",
+  "silhouette_coverages": {
+    "front": 0.07647705078125,
+    "back": 0.07647705078125,
+    "left": 0.08538818359375,
+    "right": 0.08538818359375,
+    "top": 0.1634521484375,
+    "bottom": 0.1634521484375
+  },
+  "section_coverages": {
+    "section_xy": 0.02880859375,
+    "section_xz": 0.0595703125,
+    "section_yz": 0.07574462890625
+  },
+  "voxel_stats": {
+    "resolution": 64,
+    "filled_voxels": 6356,
+    "total_voxels": 262144,
+    "fill_ratio": 0.0242462158203125,
+    "volume_estimate": 0.0242462158203125
+  }
+}

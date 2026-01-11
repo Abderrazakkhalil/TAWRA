@@ -1,0 +1,14 @@
+{
+  "status": "ISSUES",
+  "elapsed_time": 21.012702226638794,
+  "results": {
+    "initialization": {
+      "dirs_created": 1
+    },
+    "validation": {
+      "status": "ISSUES"
+    },
+    "tests": {},
+    "summary": {}
+  }
+}

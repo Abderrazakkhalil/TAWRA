@@ -1,0 +1,44 @@
+{
+  "project": "TAWRA",
+  "timestamp": "C:\\Users\\khali\\OneDrive\\Bureau\\project_TAWRA",
+  "structure_check": {
+    "status": "ok",
+    "checks": {
+      "dir_src": true,
+      "dir_src/rl": true,
+      "dir_src/agents": true,
+      "dir_src/verification": true,
+      "dir_scripts": true,
+      "dir_outputs": true,
+      "dir_configs": true,
+      "dir_data": true,
+      "file_src/__init__.py": true,
+      "file_src/rl/__init__.py": true,
+      "file_src/rl/policies.py": true,
+      "file_src/rl/ppo_trainer.py": true,
+      "file_src/agents/__init__.py": true,
+      "file_src/agents/n1_agent.py": true,
+      "file_src/agents/n2_agent.py": true,
+      "script_scripts/train_n1_direct.py": true,
+      "script_scripts/train_n2.py": true
+    },
+    "old_files": [
+      "train_n1_exact.py",
+      "train_n1_optimized.py",
+      "train_n1_progressive.py",
+      "train_n1_verified.py",
+      "debug_coverage.py",
+      "debug_e2e.py",
+      "debug_train_flow.py"
+    ]
+  },
+  "file_counts": {
+    "src_modules": 9,
+    "training_scripts": 14
+  },
+  "rl_status": {
+    "n1_script": true,
+    "n2_script": true,
+    "n1_checkpoint": true
+  }
+}

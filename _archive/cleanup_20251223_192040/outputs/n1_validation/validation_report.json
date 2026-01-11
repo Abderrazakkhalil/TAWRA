@@ -1,0 +1,513 @@
+{
+  "status": "PARTIAL",
+  "coverage_threshold": 0.95,
+  "samples_tested": 50,
+  "samples_passed": 48,
+  "average_coverage": 0.9925151177413273,
+  "min_coverage": 0.9246366077215072,
+  "max_coverage": 1.0,
+  "average_precision": 0.15379407154429173,
+  "orientation_benefit_rate": 0.0,
+  "results": [
+    {
+      "asset": "asset_0000",
+      "coverage": 0.9938287260123425,
+      "precision": 0.12444557358654344,
+      "obb_volume": 0.37761303782463074,
+      "aabb_volume": 0.340667724609375,
+      "volume_ratio": 1.1084496974945068,
+      "orientation_helps": false,
+      "passed": true
+    },
+    {
+      "asset": "asset_0001",
+      "coverage": 0.9961127308066083,
+      "precision": 0.12812271209442688,
+      "obb_volume": 0.4478209614753723,
+      "aabb_volume": 0.3967475891113281,
+      "volume_ratio": 1.1287301778793335,
+      "orientation_helps": false,
+      "passed": true
+    },
+    {
+      "asset": "asset_0002",
+      "coverage": 1.0,
+      "precision": 0.05960553557807562,
+      "obb_volume": 0.220126673579216,
+      "aabb_volume": 0.1953582763671875,
+      "volume_ratio": 1.1267844438552856,
+      "orientation_helps": false,
+      "passed": true
+    },
+    {
+      "asset": "asset_0003",
+      "coverage": 1.0,
+      "precision": 0.3827802542512795,
+      "obb_volume": 0.0482129342854023,
+      "aabb_volume": 0.02956390380859375,
+      "volume_ratio": 1.6308040618896484,
+      "orientation_helps": false,
+      "passed": true
+    },
+    {
+      "asset": "asset_0004",
+      "coverage": 0.9861007163476959,
+      "precision": 0.14018847849217206,
+      "obb_volume": 0.26315245032310486,
+      "aabb_volume": 0.23432540893554688,
+      "volume_ratio": 1.1230213642120361,
+      "orientation_helps": false,
+      "passed": true
+    },
+    {
+      "asset": "asset_0005",
+      "coverage": 0.9885781803859788,
+      "precision": 0.2015039203617972,
+      "obb_volume": 0.14928917586803436,
+      "aabb_volume": 0.12775039672851562,
+      "volume_ratio": 1.1686004400253296,
+      "orientation_helps": false,
+      "passed": true
+    },
+    {
+      "asset": "asset_0006",
+      "coverage": 0.993098084961602,
+      "precision": 0.20767182322688188,
+      "obb_volume": 0.1966472864151001,
+      "aabb_volume": 0.173126220703125,
+      "volume_ratio": 1.135860800743103,
+      "orientation_helps": false,
+      "passed": true
+    },
+    {
+      "asset": "asset_0007",
+      "coverage": 0.9880039128867837,
+      "precision": 0.1440636612739762,
+      "obb_volume": 0.5330588221549988,
+      "aabb_volume": 0.47893524169921875,
+      "volume_ratio": 1.1130081415176392,
+      "orientation_helps": false,
+      "passed": true
+    },
+    {
+      "asset": "asset_0008",
+      "coverage": 0.9991556600928774,
+      "precision": 0.08461314524737355,
+      "obb_volume": 0.7830538153648376,
+      "aabb_volume": 0.7154464721679688,
+      "volume_ratio": 1.094496726989746,
+      "orientation_helps": false,
+      "passed": true
+    },
+    {
+      "asset": "asset_0009",
+      "coverage": 0.9727221597300337,
+      "precision": 0.0920865224625624,
+      "obb_volume": 0.30005529522895813,
+      "aabb_volume": 0.263946533203125,
+      "volume_ratio": 1.1368032693862915,
+      "orientation_helps": false,
+      "passed": true
+    },
+    {
+      "asset": "asset_0010",
+      "coverage": 0.9995950870562829,
+      "precision": 0.0923487455733453,
+      "obb_volume": 0.3206166625022888,
+      "aabb_volume": 0.2757720947265625,
+      "volume_ratio": 1.1626145839691162,
+      "orientation_helps": false,
+      "passed": true
+    },
+    {
+      "asset": "asset_0011",
+      "coverage": 1.0,
+      "precision": 0.30511124473842455,
+      "obb_volume": 0.0663178563117981,
+      "aabb_volume": 0.0521240234375,
+      "volume_ratio": 1.2723088264465332,
+      "orientation_helps": false,
+      "passed": true
+    },
+    {
+      "asset": "asset_0012",
+      "coverage": 1.0,
+      "precision": 0.14554059687584295,
+      "obb_volume": 0.16287368535995483,
+      "aabb_volume": 0.135284423828125,
+      "volume_ratio": 1.2039352655410767,
+      "orientation_helps": false,
+      "passed": true
+    },
+    {
+      "asset": "asset_0013",
+      "coverage": 0.9246366077215072,
+      "precision": 0.08491083384700406,
+      "obb_volume": 0.9408268332481384,
+      "aabb_volume": 0.8658638000488281,
+      "volume_ratio": 1.086575984954834,
+      "orientation_helps": false,
+      "passed": false
+    },
+    {
+      "asset": "asset_0014",
+      "coverage": 1.0,
+      "precision": 0.2354089054461593,
+      "obb_volume": 0.022718722000718117,
+      "aabb_volume": 0.0083770751953125,
+      "volume_ratio": 2.7120113372802734,
+      "orientation_helps": false,
+      "passed": true
+    },
+    {
+      "asset": "asset_0015",
+      "coverage": 0.9953801878218722,
+      "precision": 0.11076370746178092,
+      "obb_volume": 0.4745888113975525,
+      "aabb_volume": 0.423828125,
+      "volume_ratio": 1.119767189025879,
+      "orientation_helps": false,
+      "passed": true
+    },
+    {
+      "asset": "asset_0016",
+      "coverage": 0.9935957304869913,
+      "precision": 0.14991746185127028,
+      "obb_volume": 0.19921955466270447,
+      "aabb_volume": 0.16800689697265625,
+      "volume_ratio": 1.1857819557189941,
+      "orientation_helps": false,
+      "passed": true
+    },
+    {
+      "asset": "asset_0017",
+      "coverage": 0.9955230914231856,
+      "precision": 0.19274635036496351,
+      "obb_volume": 0.08801811188459396,
+      "aabb_volume": 0.06835174560546875,
+      "volume_ratio": 1.2877229452133179,
+      "orientation_helps": false,
+      "passed": true
+    },
+    {
+      "asset": "asset_0018",
+      "coverage": 0.9952922264324262,
+      "precision": 0.27498255186853626,
+      "obb_volume": 0.12654723227024078,
+      "aabb_volume": 0.10261917114257812,
+      "volume_ratio": 1.2331733703613281,
+      "orientation_helps": false,
+      "passed": true
+    },
+    {
+      "asset": "asset_0019",
+      "coverage": 0.9775318161091074,
+      "precision": 0.1204359617358795,
+      "obb_volume": 0.7830564379692078,
+      "aabb_volume": 0.7154464721679688,
+      "volume_ratio": 1.0945004224777222,
+      "orientation_helps": false,
+      "passed": true
+    },
+    {
+      "asset": "asset_0020",
+      "coverage": 1.0,
+      "precision": 0.13281009541397354,
+      "obb_volume": 0.10353685170412064,
+      "aabb_volume": 0.08538055419921875,
+      "volume_ratio": 1.2126514911651611,
+      "orientation_helps": false,
+      "passed": true
+    },
+    {
+      "asset": "asset_0021",
+      "coverage": 0.9998739601714142,
+      "precision": 0.047065035537572526,
+      "obb_volume": 0.6738876104354858,
+      "aabb_volume": 0.613037109375,
+      "volume_ratio": 1.099260687828064,
+      "orientation_helps": false,
+      "passed": true
+    },
+    {
+      "asset": "asset_0022",
+      "coverage": 1.0,
+      "precision": 0.109201176627244,
+      "obb_volume": 0.33098819851875305,
+      "aabb_volume": 0.28972625732421875,
+      "volume_ratio": 1.1424169540405273,
+      "orientation_helps": false,
+      "passed": true
+    },
+    {
+      "asset": "asset_0023",
+      "coverage": 1.0,
+      "precision": 0.05268996117581808,
+      "obb_volume": 0.15818773210048676,
+      "aabb_volume": 0.1367034912109375,
+      "volume_ratio": 1.157159447669983,
+      "orientation_helps": false,
+      "passed": true
+    },
+    {
+      "asset": "asset_0024",
+      "coverage": 1.0,
+      "precision": 0.3210427430718647,
+      "obb_volume": 0.01694425940513611,
+      "aabb_volume": 0.01158905029296875,
+      "volume_ratio": 1.4620921611785889,
+      "orientation_helps": false,
+      "passed": true
+    },
+    {
+      "asset": "asset_0025",
+      "coverage": 0.997843665768194,
+      "precision": 0.015623944898372611,
+      "obb_volume": 0.47364577651023865,
+      "aabb_volume": 0.4252471923828125,
+      "volume_ratio": 1.113812804222107,
+      "orientation_helps": false,
+      "passed": true
+    },
+    {
+      "asset": "asset_0026",
+      "coverage": 0.9979201331114809,
+      "precision": 0.14671885511589505,
+      "obb_volume": 0.06517969816923141,
+      "aabb_volume": 0.05321502685546875,
+      "volume_ratio": 1.2248363494873047,
+      "orientation_helps": false,
+      "passed": true
+    },
+    {
+      "asset": "asset_0027",
+      "coverage": 1.0,
+      "precision": 0.1556068792015507,
+      "obb_volume": 0.09733862429857254,
+      "aabb_volume": 0.07639312744140625,
+      "volume_ratio": 1.2741804122924805,
+      "orientation_helps": false,
+      "passed": true
+    },
+    {
+      "asset": "asset_0028",
+      "coverage": 1.0,
+      "precision": 0.14150297540681447,
+      "obb_volume": 0.07608616352081299,
+      "aabb_volume": 0.03216552734375,
+      "volume_ratio": 2.3654568195343018,
+      "orientation_helps": false,
+      "passed": true
+    },
+    {
+      "asset": "asset_0029",
+      "coverage": 0.9844834232845027,
+      "precision": 0.14938578531734426,
+      "obb_volume": 0.27341485023498535,
+      "aabb_volume": 0.24526214599609375,
+      "volume_ratio": 1.114786148071289,
+      "orientation_helps": false,
+      "passed": true
+    },
+    {
+      "asset": "asset_0030",
+      "coverage": 1.0,
+      "precision": 0.12229005731373038,
+      "obb_volume": 0.06435620784759521,
+      "aabb_volume": 0.008144378662109375,
+      "volume_ratio": 7.901917457580566,
+      "orientation_helps": false,
+      "passed": true
+    },
+    {
+      "asset": "asset_0031",
+      "coverage": 1.0,
+      "precision": 0.16318207282913166,
+      "obb_volume": 0.17838890850543976,
+      "aabb_volume": 0.15727996826171875,
+      "volume_ratio": 1.1342124938964844,
+      "orientation_helps": false,
+      "passed": true
+    },
+    {
+      "asset": "asset_0032",
+      "coverage": 1.0,
+      "precision": 0.09687153735530565,
+      "obb_volume": 0.16941826045513153,
+      "aabb_volume": 0.14781951904296875,
+      "volume_ratio": 1.1461156606674194,
+      "orientation_helps": false,
+      "passed": true
+    },
+    {
+      "asset": "asset_0033",
+      "coverage": 0.9781410003938559,
+      "precision": 0.13081380036871215,
+      "obb_volume": 0.45565858483314514,
+      "aabb_volume": 0.416259765625,
+      "volume_ratio": 1.0946495532989502,
+      "orientation_helps": false,
+      "passed": true
+    },
+    {
+      "asset": "asset_0034",
+      "coverage": 0.9366043613707166,
+      "precision": 0.08361182310762143,
+      "obb_volume": 0.8630036115646362,
+      "aabb_volume": 0.7934951782226562,
+      "volume_ratio": 1.0875978469848633,
+      "orientation_helps": false,
+      "passed": false
+    },
+    {
+      "asset": "asset_0035",
+      "coverage": 1.0,
+      "precision": 0.29708392603129447,
+      "obb_volume": 0.11242669820785522,
+      "aabb_volume": 0.0733184814453125,
+      "volume_ratio": 1.5334018468856812,
+      "orientation_helps": false,
+      "passed": true
+    },
+    {
+      "asset": "asset_0036",
+      "coverage": 1.0,
+      "precision": 0.1355086833723935,
+      "obb_volume": 0.06648249179124832,
+      "aabb_volume": 0.0251312255859375,
+      "volume_ratio": 2.645413875579834,
+      "orientation_helps": false,
+      "passed": true
+    },
+    {
+      "asset": "asset_0037",
+      "coverage": 1.0,
+      "precision": 0.271098944075088,
+      "obb_volume": 0.0509168840944767,
+      "aabb_volume": 0.018848419189453125,
+      "volume_ratio": 2.701387405395508,
+      "orientation_helps": false,
+      "passed": true
+    },
+    {
+      "asset": "asset_0038",
+      "coverage": 0.9768773150746436,
+      "precision": 0.2028907798111668,
+      "obb_volume": 0.17154982686042786,
+      "aabb_volume": 0.15065765380859375,
+      "volume_ratio": 1.138673186302185,
+      "orientation_helps": false,
+      "passed": true
+    },
+    {
+      "asset": "asset_0039",
+      "coverage": 0.9997270742358079,
+      "precision": 0.221382811555663,
+      "obb_volume": 0.06598329544067383,
+      "aabb_volume": 0.05463409423828125,
+      "volume_ratio": 1.2077311277389526,
+      "orientation_helps": false,
+      "passed": true
+    },
+    {
+      "asset": "asset_0040",
+      "coverage": 0.9948595557187443,
+      "precision": 0.16696450579245747,
+      "obb_volume": 0.12974481284618378,
+      "aabb_volume": 0.112579345703125,
+      "volume_ratio": 1.1524744033813477,
+      "orientation_helps": false,
+      "passed": true
+    },
+    {
+      "asset": "asset_0041",
+      "coverage": 1.0,
+      "precision": 0.16468075539568344,
+      "obb_volume": 0.07133550196886063,
+      "aabb_volume": 0.045375823974609375,
+      "volume_ratio": 1.57210373878479,
+      "orientation_helps": false,
+      "passed": true
+    },
+    {
+      "asset": "asset_0042",
+      "coverage": 1.0,
+      "precision": 0.30710389366104457,
+      "obb_volume": 0.06326829642057419,
+      "aabb_volume": 0.033740997314453125,
+      "volume_ratio": 1.8751163482666016,
+      "orientation_helps": false,
+      "passed": true
+    },
+    {
+      "asset": "asset_0043",
+      "coverage": 1.0,
+      "precision": 0.14343082792316444,
+      "obb_volume": 0.059904586523771286,
+      "aabb_volume": 0.040721893310546875,
+      "volume_ratio": 1.471065878868103,
+      "orientation_helps": false,
+      "passed": true
+    },
+    {
+      "asset": "asset_0044",
+      "coverage": 1.0,
+      "precision": 0.09171410499683745,
+      "obb_volume": 0.0697152316570282,
+      "aabb_volume": 0.057010650634765625,
+      "volume_ratio": 1.2228457927703857,
+      "orientation_helps": false,
+      "passed": true
+    },
+    {
+      "asset": "asset_0045",
+      "coverage": 1.0,
+      "precision": 0.10557184750733138,
+      "obb_volume": 0.04055558145046234,
+      "aabb_volume": 0.0127716064453125,
+      "volume_ratio": 3.1754486560821533,
+      "orientation_helps": false,
+      "passed": true
+    },
+    {
+      "asset": "asset_0046",
+      "coverage": 0.9955849889624724,
+      "precision": 0.14701088728078754,
+      "obb_volume": 0.24498094618320465,
+      "aabb_volume": 0.2150115966796875,
+      "volume_ratio": 1.1393847465515137,
+      "orientation_helps": false,
+      "passed": true
+    },
+    {
+      "asset": "asset_0047",
+      "coverage": 0.9718215811965812,
+      "precision": 0.12730114116775806,
+      "obb_volume": 0.6858543753623962,
+      "aabb_volume": 0.62249755859375,
+      "volume_ratio": 1.1017783880233765,
+      "orientation_helps": false,
+      "passed": true
+    },
+    {
+      "asset": "asset_0048",
+      "coverage": 0.9986102103215047,
+      "precision": 0.09145135972169191,
+      "obb_volume": 0.4712555706501007,
+      "aabb_volume": 0.41791534423828125,
+      "volume_ratio": 1.127634048461914,
+      "orientation_helps": false,
+      "passed": true
+    },
+    {
+      "asset": "asset_0049",
+      "coverage": 0.9942536991811521,
+      "precision": 0.07084437984297749,
+      "obb_volume": 0.39098379015922546,
+      "aabb_volume": 0.3429412841796875,
+      "volume_ratio": 1.1400896310806274,
+      "orientation_helps": false,
+      "passed": true
+    }
+  ]
+}

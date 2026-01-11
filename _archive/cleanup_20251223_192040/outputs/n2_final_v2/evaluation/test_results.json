@@ -1,0 +1,190 @@
+{
+  "n_samples": 30,
+  "mean_iou": 0.895726102201679,
+  "std_iou": 0.23976630723657857,
+  "min_iou": 0.0,
+  "max_iou": 1.0,
+  "mean_improvement": 0.4430393256838434,
+  "individual_results": [
+    {
+      "sample": 0,
+      "initial_iou": 0.9705882352941176,
+      "final_iou": 0.9773519163763066,
+      "improvement": 0.006763681082188944
+    },
+    {
+      "sample": 1,
+      "initial_iou": 0.7788461538461539,
+      "final_iou": 0.9798387096774194,
+      "improvement": 0.20099255583126552
+    },
+    {
+      "sample": 2,
+      "initial_iou": 0.4503424657534247,
+      "final_iou": 0.9359430604982206,
+      "improvement": 0.48560059474479594
+    },
+    {
+      "sample": 3,
+      "initial_iou": 0.19206939281288724,
+      "final_iou": 0.950920245398773,
+      "improvement": 0.7588508525858857
+    },
+    {
+      "sample": 4,
+      "initial_iou": 0.11716621253405994,
+      "final_iou": 0.9555555555555556,
+      "improvement": 0.8383893430214957
+    },
+    {
+      "sample": 5,
+      "initial_iou": 0.5541795665634675,
+      "final_iou": 0.9572192513368984,
+      "improvement": 0.403039684773431
+    },
+    {
+      "sample": 6,
+      "initial_iou": 0.18808489304812834,
+      "final_iou": 0.9505912162162162,
+      "improvement": 0.7625063231680879
+    },
+    {
+      "sample": 7,
+      "initial_iou": 0.2046972395369546,
+      "final_iou": 0.953838174273859,
+      "improvement": 0.7491409347369044
+    },
+    {
+      "sample": 8,
+      "initial_iou": 0.33364661654135336,
+      "final_iou": 0.9646739130434783,
+      "improvement": 0.6310272965021249
+    },
+    {
+      "sample": 9,
+      "initial_iou": 0.23673469387755103,
+      "final_iou": 0.9508196721311475,
+      "improvement": 0.7140849782535965
+    },
+    {
+      "sample": 10,
+      "initial_iou": 0.20253623188405798,
+      "final_iou": 0.9506802721088435,
+      "improvement": 0.7481440402247855
+    },
+    {
+      "sample": 11,
+      "initial_iou": 0.26666666666666666,
+      "final_iou": 0.9523809523809523,
+      "improvement": 0.6857142857142857
+    },
+    {
+      "sample": 12,
+      "initial_iou": 1.0,
+      "final_iou": 0.9523809523809523,
+      "improvement": -0.04761904761904767
+    },
+    {
+      "sample": 13,
+      "initial_iou": 0.9173913043478261,
+      "final_iou": 0.9504504504504504,
+      "improvement": 0.03305914610262428
+    },
+    {
+      "sample": 14,
+      "initial_iou": 0.9640718562874252,
+      "final_iou": 0.9877300613496932,
+      "improvement": 0.023658205062268012
+    },
+    {
+      "sample": 15,
+      "initial_iou": 0.9562841530054644,
+      "final_iou": 0.9776536312849162,
+      "improvement": 0.021369478279451792
+    },
+    {
+      "sample": 16,
+      "initial_iou": 1.0,
+      "final_iou": 0.9776536312849162,
+      "improvement": -0.022346368715083775
+    },
+    {
+      "sample": 17,
+      "initial_iou": 0.37336093857832986,
+      "final_iou": 0.9507908611599297,
+      "improvement": 0.5774299225815999
+    },
+    {
+      "sample": 18,
+      "initial_iou": 0.2015609093993892,
+      "final_iou": 0.9504,
+      "improvement": 0.7488390906006108
+    },
+    {
+      "sample": 19,
+      "initial_iou": 0.5246647509578544,
+      "final_iou": 0.9509548611111112,
+      "improvement": 0.4262901101532568
+    },
+    {
+      "sample": 20,
+      "initial_iou": 0.2081447963800905,
+      "final_iou": 0.9583333333333334,
+      "improvement": 0.7501885369532428
+    },
+    {
+      "sample": 21,
+      "initial_iou": 0.2898767276802391,
+      "final_iou": 0.9544895448954489,
+      "improvement": 0.6646128172152098
+    },
+    {
+      "sample": 22,
+      "initial_iou": 0.34512302284710017,
+      "final_iou": 0.9532766990291263,
+      "improvement": 0.6081536761820261
+    },
+    {
+      "sample": 23,
+      "initial_iou": 0.16012308998302208,
+      "final_iou": 0.9502518891687658,
+      "improvement": 0.7901287991857437
+    },
+    {
+      "sample": 24,
+      "initial_iou": 0.04021057347670251,
+      "final_iou": 0.9547872340425532,
+      "improvement": 0.9145766605658506
+    },
+    {
+      "sample": 25,
+      "initial_iou": 0.2751322751322751,
+      "final_iou": 0.9629629629629629,
+      "improvement": 0.6878306878306878
+    },
+    {
+      "sample": 26,
+      "initial_iou": 0.6957671957671958,
+      "final_iou": 0.9598540145985401,
+      "improvement": 0.2640868188313443
+    },
+    {
+      "sample": 27,
+      "initial_iou": 0.13333333333333333,
+      "final_iou": 1.0,
+      "improvement": 0.8666666666666667
+    },
+    {
+      "sample": 28,
+      "initial_iou": 0.0,
+      "final_iou": 0.0,
+      "improvement": 0.0
+    },
+    {
+      "sample": 29,
+      "initial_iou": 1.0,
+      "final_iou": 0.0,
+      "improvement": -1.0
+    }
+  ]
+}

@@ -1,0 +1,121 @@
+# =============================================================================
+# N2 VOXEL SCULPTOR CONFIGURATION
+# =============================================================================
+# ALL hyperparameters for the N2 Sculptor Agent
+# NO HARDCODING IN CODE - Everything is loaded from here
+# =============================================================================
+
+# -----------------------------------------------------------------------------
+# Environment Settings
+# -----------------------------------------------------------------------------
+environment:
+  max_steps: 50
+  voxel_resolution: 64
+  silhouette_size: 256
+
+# -----------------------------------------------------------------------------
+# Action Space (Hierarchical)
+# -----------------------------------------------------------------------------
+action:
+  # Discrete: view selection (0-5)
+  num_views: 6
+
+  # Continuous: carving parameters
+  continuous_dim: 4 # [u, v, depth, size]
+
+  # Carving bounds
+  max_carving_size: 32
+
+# -----------------------------------------------------------------------------
+# Reward Function Weights (Mathematical Specification)
+# -----------------------------------------------------------------------------
+# R_N2 = sum_{v in ΔV} {
+#   +1.0  if v ∈ Exterior (True Positive)
+#   -3.0  if v ∈ Interior Object (False Positive - Destruction)
+#   -0.1  if v ∈ Already Empty (Useless Action)
+# }
+# -----------------------------------------------------------------------------
+reward:
+  true_positive: 1.0 # Correct exterior removal
+  false_positive: -3.0 # Destruction penalty (3x asymmetry)
+  useless_action: -0.1 # Empty space carving penalty
+  step_penalty: 0.01 # Small penalty per step
+  clip_min: -10.0 # Reward clipping min
+  clip_max: 10.0 # Reward clipping max
+
+# -----------------------------------------------------------------------------
+# PPO Training Hyperparameters
+# -----------------------------------------------------------------------------
+training:
+  algorithm: "PPO"
+
+  # Learning
+  learning_rate: 3.0e-4
+  gamma: 0.99
+  gae_lambda: 0.95
+
+  # PPO-specific
+  clip_range: 0.2
+  entropy_coef: 0.01
+  value_coef: 0.5
+  max_grad_norm: 0.5
+
+  # Rollout
+  n_steps: 512
+  batch_size: 64
+  n_epochs: 10
+
+  # Training loop
+  total_timesteps: 200000
+  checkpoint_freq: 5000
+  eval_freq: 2000
+
+# -----------------------------------------------------------------------------
+# Network Architecture
+# -----------------------------------------------------------------------------
+network:
+  # Feature extractor for voxel input
+  feature_extractor:
+    type: "VoxelCNN3D"
+    input_channels: 3 # [voxel_grid, obb_mask, error_map]
+    conv_channels: [16, 32, 64]
+    features_dim: 128
+
+  # Policy network
+  policy:
+    input_dim: 393216 # 6 * 256 * 256 (flattened silhouettes)
+    hidden_dims: [256, 256]
+    action_dim: 4
+    activation: "ReLU"
+
+  # Value network
+  value:
+    hidden_dims: [256, 128]
+    activation: "ReLU"
+
+# -----------------------------------------------------------------------------
+# N1 -> N2 Pipeline Integration
+# -----------------------------------------------------------------------------
+pipeline:
+  requires_n1_obb: true # N2 requires OBB from N1
+  obb_dim: 9 # [cx, cy, cz, w, h, d, rx, ry, rz]
+
+# -----------------------------------------------------------------------------
+# Logging & Monitoring
+# -----------------------------------------------------------------------------
+logging:
+  log_dir: "logs/n2"
+  tensorboard: true
+  wandb: false
+  wandb_project: "tawra-n2"
+  log_interval: 100
+  verbose: 1
+
+# -----------------------------------------------------------------------------
+# Checkpointing
+# -----------------------------------------------------------------------------
+checkpointing:
+  save_dir: "checkpoints/n2"
+  save_best: true
+  save_freq: 5000
+  keep_last_n: 5

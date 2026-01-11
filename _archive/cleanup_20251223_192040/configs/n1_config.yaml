@@ -1,0 +1,121 @@
+# =============================================================================
+# N1 BOX PREDICTOR CONFIGURATION
+# =============================================================================
+# ALL hyperparameters for the N1 OBB Predictor Agent
+# NO HARDCODING IN CODE - Everything is loaded from here
+# =============================================================================
+
+# -----------------------------------------------------------------------------
+# Environment Settings
+# -----------------------------------------------------------------------------
+environment:
+  max_steps: 20
+  reward_mode: "strict" # "strict" or "loose"
+  voxel_resolution: 64
+  silhouette_size: 256
+
+# -----------------------------------------------------------------------------
+# OBB (Oriented Bounding Box) Settings
+# -----------------------------------------------------------------------------
+obb:
+  action_dim: 9 # [dx, dy, dz, dw, dh, dd, drot_x, drot_y, drot_z]
+
+  # Action scaling per step
+  position_delta_scale: 0.1 # Max position change per step
+  size_delta_scale: 0.1 # Max size change per step
+  rotation_delta_deg: 15.0 # Max rotation in degrees per step
+
+  # OBB bounds
+  center_min: -0.5
+  center_max: 0.5
+  size_min: 0.01
+  size_max: 1.0
+
+# -----------------------------------------------------------------------------
+# Reward Function Weights (Mathematical Specification)
+# -----------------------------------------------------------------------------
+# R_N1 = I_{cov > threshold} · [α · IoU] + β · CosSim - γ · Vol_ratio
+# -----------------------------------------------------------------------------
+reward:
+  alpha_iou: 1.0 # Weight for IoU term
+  beta_cossim: 0.3 # Weight for direction similarity
+  gamma_volume: 0.5 # Weight for volume penalty
+  coverage_threshold: 0.95 # Gate threshold for IoU activation
+  clip_min: -10.0 # Reward clipping min
+  clip_max: 10.0 # Reward clipping max
+
+# -----------------------------------------------------------------------------
+# PPO Training Hyperparameters
+# -----------------------------------------------------------------------------
+training:
+  algorithm: "PPO"
+
+  # Learning
+  learning_rate: 3.0e-4
+  gamma: 0.99 # Discount factor
+  gae_lambda: 0.95 # GAE lambda
+
+  # PPO-specific
+  clip_range: 0.2 # PPO clip parameter
+  clip_range_vf: null # Value function clip (null = no clip)
+  entropy_coef: 0.01 # Entropy bonus coefficient
+  value_coef: 0.5 # Value loss coefficient
+  max_grad_norm: 0.5 # Gradient clipping
+
+  # Rollout
+  n_steps: 512 # Steps per rollout
+  batch_size: 64 # Minibatch size
+  n_epochs: 10 # Epochs per update
+
+  # Training loop
+  total_timesteps: 500000 # Total training timesteps
+  checkpoint_freq: 10000 # Save checkpoint every N steps
+  eval_freq: 5000 # Evaluate every N steps
+
+  # Chunk-based training
+  chunk_size: 5 # Assets per chunk
+  timesteps_per_chunk: 100000 # Timesteps per chunk
+
+# -----------------------------------------------------------------------------
+# Network Architecture
+# -----------------------------------------------------------------------------
+network:
+  # Feature extractor (CNN)
+  feature_extractor:
+    type: "SilhouetteCNN"
+    features_dim: 256
+
+    # Conv layers config
+    conv_channels: [32, 64, 128]
+    kernel_sizes: [5, 5, 5]
+    strides: [2, 2, 2]
+
+  # Policy network
+  policy:
+    hidden_dims: [256, 256]
+    activation: "ReLU"
+
+  # Value network
+  value:
+    hidden_dims: [256, 128]
+    activation: "ReLU"
+
+# -----------------------------------------------------------------------------
+# Logging & Monitoring
+# -----------------------------------------------------------------------------
+logging:
+  log_dir: "logs/n1"
+  tensorboard: true
+  wandb: false
+  wandb_project: "tawra-n1"
+  log_interval: 100 # Log every N steps
+  verbose: 1
+
+# -----------------------------------------------------------------------------
+# Checkpointing
+# -----------------------------------------------------------------------------
+checkpointing:
+  save_dir: "checkpoints/n1"
+  save_best: true
+  save_freq: 10000
+  keep_last_n: 5

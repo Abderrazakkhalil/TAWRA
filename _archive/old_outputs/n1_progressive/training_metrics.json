@@ -1,0 +1,27 @@
+{
+  "A": {
+    "avg_coverage": 33.19845186293158,
+    "best_coverage": 95.44611209570228,
+    "n_episodes": 240
+  },
+  "B_warmup": {
+    "avg_coverage": 17.767665901782728,
+    "best_coverage": 44.225254700443934,
+    "n_episodes": 30
+  },
+  "B": {
+    "avg_coverage": 7.042561830903005,
+    "best_coverage": 44.45715373780772,
+    "n_episodes": 180
+  },
+  "C_warmup": {
+    "avg_coverage": 7.424615757768693,
+    "best_coverage": 26.262626262626267,
+    "n_episodes": 30
+  },
+  "C": {
+    "avg_coverage": 2.9892902297812243,
+    "best_coverage": 28.517947390928676,
+    "n_episodes": 120
+  }
+}

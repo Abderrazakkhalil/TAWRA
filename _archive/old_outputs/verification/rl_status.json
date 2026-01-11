@@ -1,0 +1,22 @@
+{
+  "n1": {
+    "timestamp": "C:\\Users\\khali\\OneDrive\\Bureau\\project_TAWRA",
+    "checks": {
+      "uses_ppo": false,
+      "uses_rl": true,
+      "checkpoint_exists": true,
+      "checkpoint_path": "outputs\\n1_direct\\n1_final.pt",
+      "has_training_log": false,
+      "rl_hyperparams": true
+    }
+  },
+  "n2": {
+    "timestamp": "C:\\Users\\khali\\OneDrive\\Bureau\\project_TAWRA",
+    "checks": {
+      "uses_rl": true,
+      "n1_integration": true,
+      "is_sculpting": true
+    }
+  },
+  "status": "verification_complete"
+}

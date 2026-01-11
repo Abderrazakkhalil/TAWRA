@@ -1,0 +1,108 @@
+# ===========================================
+# TAWRA - .gitignore
+# ===========================================
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv/
+.env/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.project
+.pydevproject
+.spyderproject
+.spyproject
+*.sublime-workspace
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Data files (large)
+data/rl_assets/*/
+data/*.npz
+data/*.obj
+data/*.stl
+data/*.ply
+
+# Model outputs (large)
+outputs/*/models/*.pt
+outputs/*/models/*.pth
+outputs/*/logs/*.log
+outputs/**/*.pt
+*.pt
+*.pth
+*.onnx
+
+# Logs
+logs/
+*.log
+*.log.*
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+*.temp
+
+# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Coverage reports
+htmlcov/
+.coverage
+.coverage.*
+coverage.xml
+*.cover
+
+# MyPy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Pytest
+.pytest_cache/
+.cache/
+
+# Profiling
+*.prof
+*.lprof
+
+# Documentation build
+docs/_build/
+
+# Keep structure
+!data/rl_assets/.gitkeep
+!outputs/.gitkeep
+!logs/.gitkeep
